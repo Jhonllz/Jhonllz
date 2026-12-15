@@ -2,7 +2,7 @@
   <img src="./2ec968e230539165a767ce44b86df730.jpg" alt="Profile banner" width="100%" />
 </p>
 
-<h1 align="center">Hi, I’m Snake</h1>
+<h1 align="center">Hi, I’m Llz</h1>
 <h3 align="center">Software Development &amp; Game Recompilation</h3>
 <p align="center"><em>Back to nostalgia.</em></p>
 
