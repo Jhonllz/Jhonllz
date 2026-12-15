@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./4a30098d783e8476528035021e686690.jpg" alt="Profile banner" width="100%" />
+</p>
+
 ## Hi there 👋
 
 <!--
