@@ -6,6 +6,10 @@
 <h3 align="center">Software Development &amp; Game Recompilation</h3>
 <p align="center"><em>Back to nostalgia.</em></p>
 
+## About Me
+
+Bringing back nostalgia.
+
 <!--
 **Jhonllz/Jhonllz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
