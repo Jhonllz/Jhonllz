@@ -21,12 +21,6 @@
   <img src="https://skillicons.dev/icons?i=python,linux,androidstudio,cpp&amp;theme=dark" alt="Python, Linux, Android, C++" />
 </p>
 
-## Connect
-
-<a href="https://www.instagram.com/jhonatan.llz/">
-  <img src="https://img.shields.io/badge/Instagram-151515?style=for-the-badge&amp;logo=instagram&amp;logoColor=DC2626" alt="Instagram" />
-</a>
-
 ## GitHub Stats
 
 <p align="center">
