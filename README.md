@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./4a30098d783e8476528035021e686690.jpg" alt="Profile banner" width="100%" />
+  <img src="./2ec968e230539165a767ce44b86df730.jpg" alt="Profile banner" width="100%" />
 </p>
 
 ## Hi there 👋
