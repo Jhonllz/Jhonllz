@@ -8,7 +8,12 @@
 
 ## About Me
 
-Bringing back nostalgia.
+<table width="100%">
+  <tr>
+    <td width="60%">Bringing back nostalgia.</td>
+    <td align="right"><img src="./da8545597aa578b8ae0eddc379fd0252.gif" width="250" alt="Animated jazz club scene" /></td>
+  </tr>
+</table>
 
 ## Tech Stack
 
