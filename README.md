@@ -21,6 +21,18 @@
   <img src="https://skillicons.dev/icons?i=python,linux,androidstudio,cpp&amp;theme=dark" alt="Python, Linux, Android, C++" />
 </p>
 
+## GitHub Stats
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Jhonllz&amp;theme=dark&amp;background=151515&amp;ring=DC2626&amp;fire=DC2626&amp;currStreakLabel=DC2626&amp;hide_border=true" alt="GitHub contribution streak" />
+</p>
+
+## Activity Graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Jhonllz&amp;bg_color=151515&amp;color=ffffff&amp;line=dc2626&amp;point=ffffff&amp;hide_border=true" alt="GitHub contribution activity graph" width="100%" />
+</p>
+
 <!--
 **Jhonllz/Jhonllz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
